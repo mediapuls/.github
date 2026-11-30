@@ -1,5 +1,5 @@
-<a href="https://www.mediapuls.ch"><img src="banner.png" alt="mediapuls: Websites und Web-Apps aus Winterthur, seit 2017" width="100%"></a>
+<a href="https://www.mediapuls.ch/en/"><img src="banner.png" alt="mediapuls: websites and web apps from Winterthur, since 2017" width="100%"></a>
 
-Wie gut ist deine Website? Mach den [Gratis Website-Check](https://www.mediapuls.ch/de/website-check/): Speed, SEO, Sicherheit, E-Mail, Datenschutz und KI-Sichtbarkeit in einer Minute.
+How good is your website? Try the [free website check](https://www.mediapuls.ch/en/website-check/): speed, SEO, security, email, privacy and AI visibility in one minute.
 
-[mediapuls.ch](https://www.mediapuls.ch) · [hello@mediapuls.ch](mailto:hello@mediapuls.ch) · [LinkedIn](https://www.linkedin.com/company/mediapuls-ch)
+[mediapuls.ch](https://www.mediapuls.ch/en/) · [hello@mediapuls.ch](mailto:hello@mediapuls.ch) · [LinkedIn](https://www.linkedin.com/company/mediapuls-ch)
